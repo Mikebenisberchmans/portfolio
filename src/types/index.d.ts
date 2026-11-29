@@ -31,7 +31,7 @@ export type TPaper = {
   description: string;
   link: string;
   source: string;
-  badge: "mine" | "favorite";
+  badge: "mine" | "favorite" | "opengigantic";
   tags: TTag[];
 };
 

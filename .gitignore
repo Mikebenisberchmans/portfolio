@@ -33,3 +33,5 @@ dist-ssr
 portfolio-reference.txt
 portfolio-assets-small.zip
 claude-code-only.zip
+*.zip
+files.txt

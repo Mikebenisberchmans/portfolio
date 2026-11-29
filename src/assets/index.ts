@@ -50,6 +50,7 @@ import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 import servicenow from "./company/servicenow-1.jpg";
+import opengigantic from "./company/opengigantic.png";
 import education from "./hindusthan.png";
 
 import salenie from "./projects/salenie.svg";
@@ -87,6 +88,7 @@ export {
   starbucks,
   tesla,
   servicenow,
+  opengigantic,
   education,
   salenie,
   queryforge,

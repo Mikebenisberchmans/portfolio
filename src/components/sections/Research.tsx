@@ -18,6 +18,10 @@ const BADGES: Record<TPaper["badge"], { label: string; className: string }> = {
     label: "Favorite",
     className: "border border-[#915EFF] text-[#dfd9ff]",
   },
+    opengigantic: {                                   // NEW
+    label: "Open Gigantic",
+    className: "border border-[#00cea8] text-[#c9fff4]",
+  },
 };
 
 const PaperCard: React.FC<{ index: number } & TPaper> = ({

@@ -17,6 +17,7 @@ import {
   git,
   reactjs,
   servicenow,
+  opengigantic,
   education,
   salenie,
   queryforge,
@@ -248,6 +249,18 @@ const skills: TSkill[] = [
 ];
 
 const experiences: TExperience[] = [
+    {
+    title: "Open Source Contributor",
+    companyName: "Open Gigantic, Hachi & ObjectGraph (.og)",
+    icon: opengigantic,
+    iconBg: "#383E56",
+    date: "Jul 2026 - Present",
+    points: [
+      "Contributing to Hachi, Open Gigantic's open-source personal agent, built around typed, versioned, permission-scoped .og skill files.",
+      "Working with the ObjectGraph (.og) format, which lets agents read a ~30-token routing index and fetch only the node a task needs instead of dumping whole documents into context.",
+      "Writing against a codebase with enforced layer contracts, 4,300+ tests, and a preflight gate (ruff, mypy, skill lint, full pytest).",
+    ],
+  },
   {
     title: "Associate Data Engineer Intern",
     companyName: "ServiceNow, Sales & Analytics Team",
@@ -329,6 +342,19 @@ const papers: TPaper[] = [
       { name: "transformers", color: "blue-text-gradient" },
       { name: "nlp", color: "green-text-gradient" },
       { name: "llm", color: "pink-text-gradient" },
+    ],
+  },
+    {
+    title: "ObjectGraph: From Document Injection to Knowledge Traversal",
+    description:
+      "Proposes .og, a Markdown-superset file format that treats a document as a typed knowledge graph, so agents query a small index and load only the nodes they need. Reports up to 95.3% token reduction without a significant accuracy drop. This is the format Hachi is built on.",
+    link: "https://arxiv.org/abs/2604.27820",
+    source: "arXiv · 2026",
+    badge: "opengigantic",
+    tags: [
+      { name: "agents", color: "blue-text-gradient" },
+      { name: "context-engineering", color: "green-text-gradient" },
+      { name: "knowledge-graph", color: "pink-text-gradient" },
     ],
   },
   {
