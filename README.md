@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mike Benis B · 3D AI Portfolio
+# Mike Benis B · 3D Portfolio
 
 **An interactive 3D developer portfolio built with React, Three.js and Tailwind CSS.**
 Clone it, swap in your own details, and ship it in an afternoon.
@@ -12,7 +12,7 @@ Clone it, swap in your own details, and ship it in an afternoon.
 [![Three.js](https://img.shields.io/badge/Three.js-r161-000000?logo=threedotjs&logoColor=white)](https://threejs.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
-[Live demo](https://portfolio-mu-orpin-42.vercel.app/) · [Report a bug](../../issues) · [Request a feature](../../issues)
+[Live demo](https://portfolio07-r13llimqa-mikebenisberchmans-projects.vercel.app/) · [Report a bug](https://github.com/Mikebenisberchmans/portfolio/issues) · [Request a feature](https://github.com/Mikebenisberchmans/portfolio/issues)
 
 </div>
 
