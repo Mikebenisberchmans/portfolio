@@ -276,7 +276,7 @@ Third-party 3D models in `public/` are **not** covered by the MIT License. They 
 **Mike Benis B** · Data Science graduate and AI product builder
 
 - GitHub: [@Mikebenisberchmans](https://github.com/Mikebenisberchmans)
-- LinkedIn: [linkedin.com/in/mike-beni](https://linkedin.com/in/mike-beni)
+- LinkedIn: [linkedin.com/in/mike-beni](https://linkedin.com/in/mike-benis)
 - Instagram: [@\_\_mik\_\_al\_\_\_ben\_\_](https://www.instagram.com/__mik__al___ben__)
 - Email: [mikebenisberchmans@gmail.com](mailto:mikebenisberchmans@gmail.com)
 
